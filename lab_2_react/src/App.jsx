@@ -56,7 +56,7 @@ function App() {
         <Education />
         <Skills skills={skills} />
       </main>
-      <Footer email="[вписати]" github="[вписати]" />
+      <Footer github="margsol09-creator" />
     </div>
   );
 }

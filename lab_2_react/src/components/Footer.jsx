@@ -1,9 +1,8 @@
-function Footer({ email, github }) {
+function Footer({ github }) {
   return (
     <footer id="contacts">
       <h2>Контакти</h2>
       <address>
-        <p>Ел. пошта: {email}</p>
         <p>GitHub: {github}</p>
       </address>
       <p>
