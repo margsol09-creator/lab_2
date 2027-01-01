@@ -1,10 +1,17 @@
 function About() {
   return (
-    <section id="about">
-      <h2>Про мене</h2>
+    <section
+      id="about"
+      className="rounded-xl bg-orange-100 p-6 text-lg leading-relaxed md:col-span-2"
+    >
+      <h2 className="mb-2 font-serif text-2xl font-bold text-indigo-950">
+        Про мене
+      </h2>
       <p>
         Вивчаю веброзробку та основи інтернет-безпеки. Моя мета – навчитися
-        створювати <strong>зрозумілі й доступні</strong> вебсторінки.
+        створювати{' '}
+        <strong className="text-orange-800">зрозумілі й доступні</strong>{' '}
+        вебсторінки.
       </p>
     </section>
   );

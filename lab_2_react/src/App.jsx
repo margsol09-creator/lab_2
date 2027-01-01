@@ -17,11 +17,11 @@ const experience = [
   {
     title: 'Навчальний проєкт «Резюме»',
     year: '2026',
-    place: 'лабораторна робота № 2',
+    place: 'лабораторні роботи № 2 і № 3',
     tasks: [
       'Семантична розмітка сторінки мовою HTML',
       'Поділ інтерфейсу на компоненти React',
-      'Ведення історії змін у Git',
+      'Оформлення засобами CSS і Tailwind CSS',
     ],
   },
   {
@@ -36,7 +36,8 @@ const experience = [
 ];
 
 const skills = [
-  'HTML: семантична розмітка',
+  'HTML',
+  'CSS',
   'React і Vite: основи',
   'Git: базові команди',
   'Chrome DevTools',
@@ -44,13 +45,13 @@ const skills = [
 
 function App() {
   return (
-    <div>
+    <div className="min-h-screen bg-slate-50 text-slate-800">
       <Header
         name="Соловйова Маргарита Максимівна"
         position="Початковий рівень у веброзробці, навчання у закладі вищої освіти"
         links={links}
       />
-      <main>
+      <main className="mx-auto grid max-w-5xl gap-8 px-6 py-10 md:grid-cols-[3fr_2fr]">
         <About />
         <Experience items={experience} />
         <Education />

@@ -5,13 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Резюме: Соловйова Маргарита Максимівна">
   <title>Резюме – Соловйова Маргарита</title>
+  <!-- Зовнішні стилі (external): основна частина правил -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Внутрішні стилі (internal): акцентний колір саме цієї сторінки -->
+  <style>
+    :root {
+      --accent: #0f5e63;
+    }
+  </style>
 </head>
 <body>
-  <header>
-    <h1>Соловйова Маргарита Максимівна</h1>
-    <p>Початковий рівень у веброзробці, навчання у закладі вищої освіти</p>
+  <header class="page-header">
+    <!-- Вбудований стиль (inline): лише для цього заголовка -->
+    <h1 style="letter-spacing: -0.02em;">Соловйова Маргарита Максимівна</h1>
+    <p class="lead">Початковий рівень у веброзробці, навчання у закладі вищої освіти</p>
     <nav aria-label="Розділи резюме">
-      <ul>
+      <ul class="menu">
         <li><a href="#about">Про мене</a></li>
         <li><a href="#experience">Досвід</a></li>
         <li><a href="#education">Освіта</a></li>
@@ -21,8 +30,8 @@
     </nav>
   </header>
 
-  <main>
-    <section id="about">
+  <main class="layout">
+    <section id="about" class="card">
       <h2>Про мене</h2>
       <p>
         Вивчаю веброзробку та основи інтернет-безпеки. Моя мета –
@@ -30,20 +39,20 @@
       </p>
     </section>
 
-    <section id="experience">
+    <section id="experience" class="card">
       <h2>Досвід</h2>
-      <article>
+      <article class="entry">
         <h3>Навчальний проєкт «Резюме»</h3>
-        <p><time datetime="2026">2026</time>, лабораторна робота № 2</p>
+        <p class="meta"><time datetime="2026">2026</time>, лабораторні роботи № 2 і № 3</p>
         <ul>
           <li>Семантична розмітка сторінки мовою HTML</li>
           <li>Поділ інтерфейсу на компоненти React</li>
-          <li>Ведення історії змін у Git</li>
+          <li>Оформлення засобами CSS і Tailwind CSS</li>
         </ul>
       </article>
-      <article>
+      <article class="entry">
         <h3>Аналіз завантаження вебсторінок</h3>
-        <p><time datetime="2026">2026</time>, лабораторна робота № 1</p>
+        <p class="meta"><time datetime="2026">2026</time>, лабораторна робота № 1</p>
         <ul>
           <li>Дослідження запитів і заголовків HTTP у Chrome DevTools</li>
           <li>Перевірка сертифіката сайту та версії TLS</li>
@@ -51,25 +60,26 @@
       </article>
     </section>
 
-    <section id="education">
+    <section id="education" class="card">
       <h2>Освіта</h2>
-      <article>
+      <article class="entry">
         <h3>Національний університет «Львівська політехніка»</h3>
-        <p>ІКТА, спеціальність «Кібербезпека», 2 курс, група КБ-22з</p>
+        <p class="meta">ІКТА, спеціальність «Кібербезпека», 2 курс, група КБ-22з</p>
       </article>
-      <article>
+      <article class="entry">
         <h3>Курс «Безпека в інтернеті під час війни: практичний курс»</h3>
-        <p>
+        <p class="meta">
           <a href="https://prometheus.org.ua">Prometheus</a>,
           <time datetime="2026-12-17">17.12.2026</time>, 15 годин
         </p>
       </article>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="card">
       <h2>Навички</h2>
-      <ul>
-        <li>HTML: семантична розмітка</li>
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
         <li>React і Vite: основи</li>
         <li>Git: базові команди</li>
         <li>Chrome DevTools</li>
@@ -80,7 +90,7 @@
   <footer id="contacts">
     <h2>Контакти</h2>
     <address>
-      <p>GitHub: margsol09-creator</p>
+      <p>GitHub: <a href="https://github.com/margsol09-creator">margsol09-creator</a></p>
     </address>
     <p><small>© 2026 Соловйова Маргарита</small></p>
   </footer>
