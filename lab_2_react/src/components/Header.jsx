@@ -1,4 +1,4 @@
-function Header({ name, position, links }) {
+function Header({ name, position, links, theme, onToggleTheme }) {
   return (
     <header className="bg-indigo-950 px-6 py-10 text-white md:px-12 md:py-14">
       <h1 className="font-serif text-3xl font-bold tracking-wide md:text-5xl">
@@ -19,6 +19,13 @@ function Header({ name, position, links }) {
           ))}
         </ul>
       </nav>
+      <button
+        type="button"
+        onClick={onToggleTheme}
+        className="mt-5 cursor-pointer rounded-lg bg-orange-400 px-4 py-2 font-medium text-indigo-950 transition hover:bg-orange-300"
+      >
+        {theme === 'dark' ? 'Увімкнути денну тему' : 'Увімкнути нічну тему'}
+      </button>
     </header>
   );
 }

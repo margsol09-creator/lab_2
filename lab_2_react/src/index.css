@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* Класи dark: діють усередині елемента з класом dark */
+@custom-variant dark (&:where(.dark, .dark *));

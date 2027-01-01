@@ -1,4 +1,15 @@
+import { useEffect, useState } from 'react';
+
+const KEYS = ['userAgent', 'platform'];
+
 function Footer({ github }) {
+  const [systemInfo, setSystemInfo] = useState([]);
+
+  useEffect(() => {
+    KEYS.forEach((key) => localStorage.setItem(key, navigator[key]));
+    setSystemInfo(KEYS.map((key) => [key, localStorage.getItem(key)]));
+  }, []);
+
   return (
     <footer
       id="contacts"
@@ -16,6 +27,17 @@ function Footer({ github }) {
           </a>
         </p>
       </address>
+      <h3 className="mt-6 font-semibold text-white">
+        Дані браузера й системи з localStorage
+      </h3>
+      <dl className="mt-2">
+        {systemInfo.map(([key, value]) => (
+          <div key={key} className="flex flex-col sm:flex-row sm:gap-4">
+            <dt className="w-28 shrink-0 text-indigo-300">{key}</dt>
+            <dd className="wrap-anywhere">{value}</dd>
+          </div>
+        ))}
+      </dl>
       <p className="mt-6 text-indigo-300">
         <small className="text-sm">© 2026 Соловйова Маргарита</small>
       </p>
